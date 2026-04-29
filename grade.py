@@ -3,7 +3,7 @@
 # Dimarucut, Franchesca
 
 #Define all the subjects on a single list
-subjects = ["Net1", "Rizal", "PE", "WebDev", "Cisco"]
+subjects = ("Net1", "Rizal", "PE", "WebDev", "Cisco")
 
 #Function that verify the grade if its not negative number or more than 100
 def verify_grade(grade):
